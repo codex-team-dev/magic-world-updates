@@ -1,8 +1,14 @@
 {
  "base": 1798335707,
  "build": 1798800937,
- "app": "https://github.com/codex-team-dev/magic-world-updates/releases/latest/download/MagicWorld.apk",
  "file": "update-1798800937.pck",
  "size": 4343004,
- "md5": "a021e95b979a0fe9c077ad1fc70739c0"
+ "md5": "a021e95b979a0fe9c077ad1fc70739c0",
+ "app": "https://github.com/codex-team-dev/magic-world-updates/releases/latest/download/MagicWorld.apk",
+ "apps": {
+  "1798806862": {
+   "build": 1798806862
+  }
+ },
+ "newest": 1798806862
 }
